@@ -200,7 +200,7 @@
   "BestSellers": [
     {
       "id": 1,
-      "img": "./src/assets/Image/BestSellers/Coat.jpeg",
+      "img": "/Image/BestSellers/Coat.jpeg",
       "alt": "Best Seller 1",
       "title": "Classic Trench Coat",
       "price": "$135",
@@ -208,7 +208,7 @@
     },
     {
       "id": 2,
-      "img": "./src/assets/Image/BestSellers/Loafers.jpeg",
+      "img": "/Image/BestSellers/Loafers.jpeg",
       "alt": "Best Seller 2",
       "title": "Leather Loafers",
       "price": "$82",
@@ -216,7 +216,7 @@
     },
     {
       "id": 3,
-      "img": "./src/assets/Image/BestSellers/Bag.jpeg",
+      "img": "/Image/BestSellers/Bag.jpeg",
       "alt": "Best Seller 3",
       "title": "Structured Leather Bag",
       "price": "$110",
@@ -224,7 +224,7 @@
     },
     {
       "id": 4,
-      "img": "./src/assets/Image/BestSellers/Pants.jpeg",
+      "img": "/Image/BestSellers/Pants.jpeg",
       "alt": "Best Seller 4",
       "title": "Tailored Wide-Leg Pants",
       "price": "$65",
@@ -232,7 +232,7 @@
     },
     {
       "id": 5,
-      "img": "./src/assets/Image/BestSellers/Earrings.jpeg",
+      "img": "/Image/BestSellers/Earrings.jpeg",
       "alt": "Best Seller 5",
       "title": "Pearl Drop Earrings",
       "price": "$42",
@@ -240,7 +240,7 @@
     },
     {
       "id": 6,
-      "img": "./src/assets/Image/BestSellers/belt.jpeg",
+      "img": "/Image/BestSellers/belt.jpeg",
       "alt": "Best Seller 6",
       "title": "Classic Leather Belt",
       "price": "$48",
@@ -273,7 +273,7 @@
   "ShopProduct": [
     {
       "id": "1",
-      "img": "./src/assets/Image/ShopProduct/Soft Knit Sweater.png",
+      "img": "/Image/ShopProduct/Soft Knit Sweater.png",
       "alt": "ShopProduct1",
       "title": "Soft Knit Sweater",
       "price": "$68",
@@ -281,7 +281,7 @@
     },
     {
       "id": "2",
-      "img": "./src/assets/Image/ShopProduct/pleated mini skirt.jpeg",
+      "img": "/Image/ShopProduct/pleated mini skirt.jpeg",
       "alt": "ShopProduct2",
       "title": "Pleated mini skirt",
       "price": "$52",
@@ -289,7 +289,7 @@
     },
     {
       "id": "3",
-      "img": "./src/assets/Image/ShopProduct/Leather Bag.jpeg",
+      "img": "/Image/ShopProduct/Leather Bag.jpeg",
       "alt": "ShopProduct3",
       "title": "Structured Leather Bag",
       "price": "$110",
@@ -297,7 +297,7 @@
     },
     {
       "id": "4",
-      "img": "./src/assets/Image/ShopProduct/Wide Leg.jpeg",
+      "img": "/Image/ShopProduct/Wide Leg.jpeg",
       "alt": "ShopProduct4",
       "title": "Tailored Wide-Leg Pants ",
       "price": "$74",
@@ -305,7 +305,7 @@
     },
     {
       "id": "5",
-      "img": "./src/assets/Image/ShopProduct/Ribbed Knit Top.jpeg",
+      "img": "/Image/ShopProduct/Ribbed Knit Top.jpeg",
       "alt": "ShopProduct5",
       "title": "Ribbed knit top",
       "price": "$38",
@@ -313,7 +313,7 @@
     },
     {
       "id": "6",
-      "img": "./src/assets/Image/ShopProduct/Earring.jpeg",
+      "img": "/Image/ShopProduct/Earring.jpeg",
       "alt": "ShopProduct6",
       "title": "Pearl drop earring",
       "price": "$42",
@@ -325,7 +325,7 @@
       "id": 1,
       "title": "Minimal Style",
       "description": "Simple pieces and effortless looks for everyday elegance.",
-      "image": "./src/assets/Image/FeaturedCollections/Minimal Style.jpeg",
+      "image": "/Image/FeaturedCollections/Minimal Style.jpeg",
       "alt": "FeaturedCollections1",
       "link": "/shop?collection=minimal-style"
     },
@@ -333,7 +333,7 @@
       "id": 2,
       "title": "Old Money",
       "description": "Timeless outfits inspired by classic luxury.",
-      "image": "./src/assets/Image/FeaturedCollections/Old Money.jpg",
+      "image": "/Image/FeaturedCollections/Old Money.jpg",
       "alt": "FeaturedCollections2",
       "link": "/shop?collection=old-money"
     },
@@ -341,7 +341,7 @@
       "id": 3,
       "title": "Summer Edit",
       "description": "Fresh and effortless looks for sunny days.",
-      "image": "./src/assets/Image/FeaturedCollections/Summer Edit.jpeg",
+      "image": "/Image/FeaturedCollections/Summer Edit.jpeg",
       "alt": "FeaturedCollections3",
       "link": "/shop?collection=summer-edit"
     },
@@ -349,7 +349,7 @@
       "id": 4,
       "title": "Everyday Chic",
       "description": "Comfortable outfits with a touch of sophistication.",
-      "image": "./src/assets/Image/FeaturedCollections/Everyday Chic.jpeg",
+      "image": "/Image/FeaturedCollections/Everyday Chic.jpeg",
       "alt": "FeaturedCollections4",
       "link": "/shop?collection=everyday-chic"
     },
@@ -357,7 +357,7 @@
       "id": 5,
       "title": "Evening Wear",
       "description": "Elegant looks for special moments and occasions.",
-      "image": "./src/assets/Image/FeaturedCollections/Evening Wear.jpeg",
+      "image": "/Image/FeaturedCollections/Evening Wear.jpeg",
       "alt": "FeaturedCollections5",
       "link": "/shop?collection=evening-wear"
     },
@@ -365,7 +365,7 @@
       "id": 6,
       "title": "Seasonal Picks",
       "description": "Discover our favorite styles of the season.",
-      "image": "./src/assets/Image/FeaturedCollections/Seasonal Picks.jpeg",
+      "image": "/Image/FeaturedCollections/Seasonal Picks.jpeg",
       "alt": "FeaturedCollections6",
       "link": "/shop?collection=seasonal-picks"
     }

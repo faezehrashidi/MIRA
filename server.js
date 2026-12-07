@@ -14,6 +14,7 @@ const dbPath = path.join(__dirname, "db.json");
 
 app.use(cors());
 app.use(express.json());
+app.use(express.static(path.join(__dirname, "public")));
 
 app.get("/", (req, res) => {
     res.send("MIRA API is running!");
