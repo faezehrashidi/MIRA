@@ -1,0 +1,144 @@
+/* start ShopProduct */
+@media (max-width: 660px) {
+  .shopProduct {
+    width: 100%;
+    padding: 30px 15px;
+    background-color: #f8f1e8;
+  }
+  .shopProduct h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #292929;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 12px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+  }
+  .card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+  }
+  .card h3 {
+    font-size: 13px;
+    font-weight: 500;
+    color: #292929;
+    margin: 4px 0 0;
+  }
+  .card span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #292929;
+  }
+  .card p {
+    font-size: 11px;
+    color: #888;
+    margin: 0;
+  }
+}
+@media (min-width: 661px) and (max-width: 1023px) {
+  .shopProduct {
+    width: 100%;
+    padding: 45px 25px;
+    background-color: #f8f1e8;
+  }
+  .shopProduct h1 {
+    font-size: 29px;
+    margin-bottom: 30px;
+    color: #292929;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 18px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+  }
+  .card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+  }
+  .card h3 {
+    font-size: 15px;
+    font-weight: 500;
+    color: #292929;
+    margin: 4px 0 0;
+  }
+  .card span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #292929;
+  }
+  .card p {
+    font-size: 12px;
+    color: #888;
+    margin: 0;
+  }
+}
+@media (min-width: 1024px) {
+  .shopProduct {
+    width: 100%;
+    padding: 60px 5%;
+    background-color: #f8f1e8;
+  }
+  .shopProduct h1 {
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 35px;
+    color: #292929;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px 22px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    cursor: pointer;
+  }
+  .card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+  .card:hover img {
+    transform: scale(1.03);
+  }
+  .card h3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #292929;
+    margin: 5px 0 0;
+  }
+  .card span {
+    font-size: 15px;
+    font-weight: 600;
+    color: #292929;
+  }
+  .card p {
+    font-size: 13px;
+    color: #888;
+    margin: 0;
+  }
+}
+/* end ShopProduct */

@@ -1,0 +1,185 @@
+/* start CollectionsBanner */
+@media (max-width: 660px) {
+  .collectionsBanner {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+  }
+  .collectionsBanner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .collectionsBanner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  .bannerContent {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    right: 20px;
+    transform: translateY(-50%);
+    z-index: 2;
+    max-width: 100%;
+    color: #fff;
+  }
+  .bannerContent span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #e6cdb3;
+  }
+  .bannerContent h1 {
+    font-size: 27px;
+    font-weight: 500;
+    margin: 14px 0;
+    line-height: 1.2;
+  }
+  .bannerContent p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #f1e9e1;
+    margin-bottom: 20px;
+  }
+  .bannerBtn {
+    display: inline-block;
+    padding: 11px 20px;
+    background-color: #f5eee5;
+    color: #30251e;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    transition: 0.3s;
+  }
+}
+@media (min-width: 661px) and (max-width: 1023px) {
+  .collectionsBanner {
+    width: 100%;
+    height: 380px;
+    position: relative;
+    overflow: hidden;
+  }
+  .collectionsBanner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .collectionsBanner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.15),
+      transparent
+    );
+  }
+  .bannerContent {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    z-index: 2;
+    max-width: 400px;
+    color: #fff;
+  }
+  .bannerContent span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #e6cdb3;
+  }
+  .bannerContent h1 {
+    font-size: 38px;
+    font-weight: 500;
+    margin: 18px 0;
+    line-height: 1.2;
+  }
+  .bannerContent p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #f1e9e1;
+    margin-bottom: 24px;
+  }
+  .bannerBtn {
+    display: inline-block;
+    padding: 13px 26px;
+    background-color: #f5eee5;
+    color: #30251e;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+    transition: 0.3s;
+  }
+}
+@media (min-width: 1024px) {
+  .collectionsBanner {
+    width: 100%;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+  }
+  .collectionsBanner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .collectionsBanner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.15),
+      transparent
+    );
+  }
+  .bannerContent {
+    position: absolute;
+    top: 50%;
+    left: 7%;
+    transform: translateY(-50%);
+    z-index: 2;
+    max-width: 480px;
+    color: #fff;
+  }
+  .bannerContent span {
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #e6cdb3;
+  }
+  .bannerContent h1 {
+    font-size: 48px;
+    font-weight: 500;
+    margin: 20px 0;
+    line-height: 1.2;
+  }
+  .bannerContent p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #f1e9e1;
+    margin-bottom: 28px;
+  }
+  .bannerBtn {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: #f5eee5;
+    color: #30251e;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+  .bannerBtn:hover {
+    background-color: #c6a989;
+    color: #fff;
+  }
+}
+/* end CollectionsBanner */

@@ -1,0 +1,106 @@
+/* start ContactHero */
+@media (max-width: 660px) {
+  .contactHero {
+    width: 100%;
+    min-height: 300px;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: #f8f1e8;
+  }
+  .contactHeroContent {
+    width: 100%;
+  }
+  .contactHeroContent span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #a47b55;
+  }
+  .contactHeroContent h1 {
+    font-size: 30px;
+    line-height: 1.4;
+    color: #29251f;
+    margin: 18px 0;
+  }
+  .contactHeroContent p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #6b6259;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+}
+@media (min-width: 661px) and (max-width: 1023px) {
+  .contactHero {
+    width: 100%;
+    min-height: 350px;
+    padding: 60px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: #f8f1e8;
+  }
+  .contactHeroContent {
+    width: 100%;
+    max-width: 650px;
+  }
+  .contactHeroContent span {
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #a47b55;
+  }
+  .contactHeroContent h1 {
+    font-size: 42px;
+    line-height: 1.3;
+    color: #29251f;
+    margin: 20px 0;
+  }
+  .contactHeroContent p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #6b6259;
+    max-width: 550px;
+    margin: 0 auto;
+  }
+}
+@media (min-width: 1024px) {
+  .contactHero {
+    width: 100%;
+    min-height: 420px;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: #f8f1e8;
+  }
+  .contactHeroContent {
+    width: 100%;
+    max-width: 800px;
+  }
+  .contactHeroContent span {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #a47b55;
+  }
+  .contactHeroContent h1 {
+    font-size: 56px;
+    line-height: 1.3;
+    color: #29251f;
+    margin: 25px 0;
+  }
+  .contactHeroContent p {
+    font-size: 17px;
+    line-height: 2;
+    color: #6b6259;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+}
+/* end ContactHero */

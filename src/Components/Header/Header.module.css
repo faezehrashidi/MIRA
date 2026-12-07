@@ -1,0 +1,225 @@
+/* start header */
+@media (max-width: 660px) {
+  .mobtab {
+    width: 100%;
+    max-width: 100%;
+    padding: 0px 8px;
+    height: 65px;
+    background-color: #f8f1e8;
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .mobtab .logo {
+    width: 35%;
+    max-width: 35%;
+    height: 100%;
+  }
+  .mobtab .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .mobtab button.menuButton {
+    border: none;
+    background-color: transparent;
+  }
+  .mobtab .menu {
+    width: 55%;
+    max-width: 55%;
+    height: 100vh;
+    background-color: #faf4ed;
+    display: flex;
+    flex-flow: column;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+  }
+  .mobtab button.closebtn {
+    padding: 22px 22px 0px 0px;
+    border: none;
+    background-color: transparent;
+    align-self: flex-end;
+  }
+  .mobtab .menu ul {
+    margin: 0;
+    padding: 15px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: start;
+    gap: 30px;
+  }
+  .mobtab .menu li {
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    gap: 6px;
+  }
+  .mobtab .menu a {
+    font-size: 0.8rem;
+    font-family: Poppins-Bold;
+    text-decoration: none;
+    color: #492a2b;
+  }
+  .mobtab .menu a:hover {
+    color: #8d3f4b;
+  }
+  .mobtab .menu {
+    animation: slideIn 2s ease forwards;
+  }
+  @keyframes slideIn {
+    from {
+      transform: translateX(-100%);
+    }
+
+    to {
+      transform: translateX(0);
+    }
+  }
+  .desktop {
+    display: none;
+  }
+}
+@media (min-width: 661px) and (max-width: 1024px) {
+  .mobtab {
+    width: 100%;
+    max-width: 100%;
+    padding: 0px 8px;
+    height: 65px;
+    background-color: #f8f1e8;
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .mobtab .logo {
+    width: 40%;
+    max-width: 40%;
+    height: 100%;
+  }
+  .mobtab .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .mobtab button.menuButton {
+    border: none;
+    background-color: transparent;
+  }
+  .mobtab .menu {
+    display: flex;
+    flex-flow: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 40%;
+    background-color: #faf4ed;
+    z-index: 100;
+  }
+  .mobtab button.closebtn {
+    padding: 22px 22px 0px 0px;
+    border: none;
+    background-color: transparent;
+    align-self: flex-end;
+  }
+  .mobtab .menu ul {
+    margin: 0;
+    padding: 15px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: start;
+    gap: 30px;
+  }
+  .mobtab .menu li {
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+    gap: 6px;
+  }
+  .mobtab .menu a {
+    font-size: 1.1rem;
+    font-family: Poppins-Bold;
+    text-decoration: none;
+    color: #492a2b;
+  }
+  .mobtab .menu a:hover {
+    color: #8d3f4b;
+  }
+  .mobtab .menu {
+    animation: slideIn 2s ease forwards;
+  }
+  @keyframes slideIn {
+    from {
+      transform: translateX(-100%);
+    }
+
+    to {
+      transform: translateX(0);
+    }
+  }
+  .desktop {
+    display: none;
+  }
+}
+@media (min-width: 1024px) {
+  .desktop {
+    width: 100%;
+    max-width: 100%;
+    padding: 0px 12px;
+    height: 80px;
+    background-color: #f8f1e8;
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .desktop .logo {
+    width: 20%;
+    height: 100%;
+  }
+  .desktop .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .desktop .menu {
+    width: 60%;
+  }
+  .desktop .menu ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-flow: row;
+    justify-content: space-evenly;
+    align-items: end;
+  }
+  .desktop .menu a {
+    font-size: 1.1rem;
+    font-family: Poppins-Bold;
+    text-decoration: none;
+    color: #492a2b;
+  }
+  .desktop .menu a:hover {
+    text-decoration: underline;
+    color: #8d3f4b;
+  }
+  .desktop .icons {
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+  .desktop .icons svg:hover {
+    transform: scale(1.1);
+  }
+  .mobtab {
+    display: none;
+  }
+}
+/* end header */

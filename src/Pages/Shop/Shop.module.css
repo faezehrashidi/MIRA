@@ -1,0 +1,33 @@
+@media (max-width: 660px) {
+  .filter {
+    width: 100%;
+    background-color: #f8f1e8;
+    display: flex;
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 20px;
+  }
+}
+@media (min-width: 661px) and (max-width: 1023px) {
+  .filter {
+    width: 100%;
+    background-color: #f8f1e8;
+    display: flex;
+    flex-flow: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+}
+@media (min-width: 1024px) {
+  .filter {
+    width: 100%;
+    background-color: #f8f1e8;
+    display: flex;
+    flex-flow: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+  }
+}

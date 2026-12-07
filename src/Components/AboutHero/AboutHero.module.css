@@ -1,0 +1,191 @@
+/* start aboutHero */
+@media (max-width: 660px) {
+  .aboutHero {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+  }
+  .aboutHeroImage {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+  }
+  .aboutHeroImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .aboutHeroContent {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+  .aboutHeroContent span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #fff;
+  }
+  .aboutHeroContent h1 {
+    font-size: 30px;
+    color: #fff;
+    margin: 0;
+  }
+  .aboutHeroContent p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #fff;
+    margin: 0;
+  }
+  .aboutHeroContent button {
+    padding: 12px 28px;
+    background-color: #fff;
+    color: #29251f;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 661px) and (max-width: 1023px) {
+  .aboutHero {
+    width: 100%;
+    height: 420px;
+    position: relative;
+    overflow: hidden;
+  }
+  .aboutHeroImage {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+  }
+  .aboutHeroImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .aboutHeroContent {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+  .aboutHeroContent span {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #fff;
+  }
+  .aboutHeroContent h1 {
+    font-size: 38px;
+    color: #fff;
+    margin: 0;
+  }
+  .aboutHeroContent p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #fff;
+    margin: 0;
+  }
+  .aboutHeroContent button {
+    padding: 13px 30px;
+    background-color: #fff;
+    color: #29251f;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+}
+@media (min-width: 1024px) {
+  .aboutHero {
+    width: 100%;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+  }
+  .aboutHeroImage {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+  }
+  .aboutHeroImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .aboutHeroContent {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 50px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+  .aboutHeroContent span {
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: #fff;
+  }
+  .aboutHeroContent h1 {
+    font-size: 52px;
+    color: #fff;
+    margin: 0;
+  }
+  .aboutHeroContent p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #fff;
+    margin: 0;
+  }
+  .aboutHeroContent button {
+    padding: 15px 35px;
+    background-color: #fff;
+    color: #29251f;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .aboutHeroContent button:hover {
+    background-color: #a47b55;
+    color: #fff;
+  }
+}
+/* end aboutHero */

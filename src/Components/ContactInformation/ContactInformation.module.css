@@ -1,0 +1,207 @@
+/* start ContactInformation */
+@media (max-width: 660px) {
+  .contactInformation {
+    width: 100%;
+    padding: 55px 18px;
+    background-color: #f8f1e8;
+    border-top: 1px solid #e5d9ca;
+    box-sizing: border-box;
+  }
+  .contactInformationHeader {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+  .contactInformationHeader h2 {
+    font-size: 25px;
+    color: #29251f;
+    margin-bottom: 12px;
+  }
+  .contactInformationHeader p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #6b6259;
+  }
+  .contactInformationCards {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .contactCard {
+    width: 100%;
+    padding: 28px 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  .contactCardIcon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a47b55;
+    background-color: #f8f1e8;
+    border-radius: 50%;
+  }
+  .contactCardIcon svg {
+    width: 26px;
+    height: 26px;
+    display: block;
+  }
+  .contactCard h3 {
+    font-size: 18px;
+    color: #29251f;
+    margin-bottom: 12px;
+  }
+  .contactCard p,
+  .contactCard a {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #6b6259;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+}
+@media (min-width: 661px) and (max-width: 1023px) {
+  .contactInformation {
+    width: 100%;
+    padding: 65px 35px;
+    background-color: #f8f1e8;
+    border-top: 1px solid #e5d9ca;
+    box-sizing: border-box;
+  }
+  .contactInformationHeader {
+    text-align: center;
+    margin-bottom: 42px;
+  }
+  .contactInformationHeader h2 {
+    font-size: 29px;
+    color: #29251f;
+    margin-bottom: 14px;
+  }
+  .contactInformationHeader p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #6b6259;
+  }
+  .contactInformationCards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  .contactCard {
+    width: 100%;
+    padding: 32px 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  .contactCardIcon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a47b55;
+    background-color: #f8f1e8;
+    border-radius: 50%;
+  }
+  .contactCardIcon svg {
+    width: 27px;
+    height: 27px;
+    display: block;
+  }
+  .contactCard h3 {
+    font-size: 19px;
+    color: #29251f;
+    margin-bottom: 13px;
+  }
+  .contactCard p,
+  .contactCard a {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #6b6259;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+}
+@media (min-width: 1024px) {
+  .contactInformation {
+    width: 100%;
+    padding: 85px 8%;
+    background-color: #f8f1e8;
+    border-top: 1px solid #e5d9ca;
+    box-sizing: border-box;
+  }
+  .contactInformationHeader {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  .contactInformationHeader h2 {
+    font-size: 34px;
+    color: #29251f;
+    margin-bottom: 16px;
+  }
+  .contactInformationHeader p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #6b6259;
+  }
+  .contactInformationCards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .contactCard {
+    width: 100%;
+    padding: 40px 25px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+  }
+  .contactCard:hover {
+    transform: translateY(-6px);
+  }
+  .contactCardIcon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a47b55;
+    background-color: #f8f1e8;
+    border-radius: 50%;
+  }
+  .contactCardIcon svg {
+    width: 28px;
+    height: 28px;
+    display: block;
+  }
+  .contactCard h3 {
+    font-size: 20px;
+    color: #29251f;
+    margin-bottom: 15px;
+  }
+  .contactCard p,
+  .contactCard a {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #6b6259;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.3s ease;
+  }
+  .contactCard a:hover {
+    color: #a47b55;
+  }
+}
+/* end ContactInformation */

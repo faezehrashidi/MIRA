@@ -1,0 +1,373 @@
+{
+  "Featured": [
+    {
+      "id": "1",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZKB8jQvbs_CU6_ZmN1MgEkO8TJdyrunis6fH6tE5ABnwfItP0X8UjJMd0&s=10",
+      "alt": "Featured1",
+      "title": "Classic Blazer",
+      "price": "$89"
+    },
+    {
+      "id": "2",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9ElozxwP8jaBD_VUYDomTs4ugBOi4_MOcRqsJBE-wavrR6PdWJlQUIJM&s=10",
+      "alt": "Featured2",
+      "title": "Satin Blouse",
+      "price": "$45"
+    },
+    {
+      "id": "3",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe7etgLcxQXjDN_9oWC1Rr_SC-43XX5M9m0pwcEsjK8Fox7ednsTmA4t6U&s=10",
+      "alt": "Featured3",
+      "title": "Wide-Leg Trousers",
+      "price": "$59"
+    },
+    {
+      "id": "4",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjI2UPrOBnH1IBURV784hJKTMjU9qtwq-hmUOp8HPqdqxtJTZUCtgnPNA&s=10",
+      "alt": "Featured4",
+      "title": "Vintage Handbag",
+      "price": "$75"
+    },
+    {
+      "id": "5",
+      "img": "https://www.sosandar.com/media/catalog/product/cache/f57ffca6943f53694da5d1d8d838ac28/w/e/web_2606_60_ssbt1769bk0001_s20tj265bk0001_60_5847_rt_1.jpg",
+      "alt": "Featured5",
+      "title": "Leather Shoulder Bag",
+      "price": "$95"
+    },
+    {
+      "id": "6",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0B17qNFMGVoHtCIxOdhE8fjF5oB-vLWc4idPefh9ta7xYHZuNov4HI6dz&s=10",
+      "alt": "Featured6",
+      "title": "Ballet Flats",
+      "price": "$55"
+    },
+    {
+      "id": "7",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6amd5cnorPHGBYDO58-xNPJikFqoG5DnnWfcS0swMgvmgGyIibEr_Kf4&s=10",
+      "alt": "Featured7",
+      "title": "Classic Loafers",
+      "price": "$69"
+    },
+    {
+      "id": "8",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEarVOTXljNH3wGJN7YwXKFddG-jbZ4SWr7pW8zH1tKXu6fhyXWp3wtCQY&s=10",
+      "alt": "Featured8",
+      "title": "Gold Pendant Necklace",
+      "price": "$29"
+    },
+    {
+      "id": "9",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwIWblk_U9J2GoEYz2G1wZ-rx1C0ZVzgF3CaLcvXHF9_B0Gb4PdU-Z5r5c&s=10",
+      "alt": "Featured9",
+      "title": "Pearl Earrings",
+      "price": "$25"
+    },
+    {
+      "id": "10",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrtYa7UgZZphzUmd6eYLROz9NDN-9Zx1tscF7-Rzr9reb8vwc_dm7z0K0&s=10",
+      "alt": "Featured10",
+      "title": "Cat-Eye Sunglasses",
+      "price": "$39"
+    },
+    {
+      "id": "11",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDmymgPPBgnbCtq4CCOd9YSN0S8jlEuhHj39ElEMalWYOhTd2HoPamfok6&s=10",
+      "alt": "Featured11",
+      "title": "Trench Coat",
+      "price": "$129"
+    },
+    {
+      "id": "12",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUStBGhJcAMhKqlJy54j4rHbcYSjCjXHb87ymbxH7qkLDxY1hHWFnb1OI&s=10",
+      "alt": "Featured12",
+      "title": "Knit Cardigan",
+      "price": "$65"
+    },
+    {
+      "id": "13",
+      "img": "https://static.lichishop.ru/product/49278/92ddb5ff9f167749d8564ba771fe4086.jpg",
+      "alt": "Featured13",
+      "title": "Pleated Midi Skirt",
+      "price": "$49"
+    },
+    {
+      "id": "14",
+      "img": "https://raven.contrado.app/resources/images/2026-2/250788/personalised-scarf--teal-silk-headscarf-with-shell-print-styled-for-summer-resort-wear1634828_l.jpeg?w=1400&h=1900&fit=crop&dpr=1",
+      "alt": "Featured14",
+      "title": "Silk Scarf",
+      "price": "$22"
+    }
+  ],
+  "NewArrivals": [
+    {
+      "id": 1,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq7DQG8xwgjkyjaCXcIfm8sR973-Ndzw4g3xKOk22C67SFABooMrAk-p1g&s=10",
+      "alt": "New Arrivals 1",
+      "title": "Soft Knit Sweater",
+      "price": "$68",
+      "category": "Knitwear"
+    },
+    {
+      "id": 2,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSPpELxsycozJ7AhT02dqaXFE2NB2Kjl83CDeisKqxBHoAtYnTlY0eWYs&s=10",
+      "alt": "New Arrivals 2",
+      "title": "Pleated Mini Skirt",
+      "price": "$52",
+      "category": "Skirts"
+    },
+    {
+      "id": 3,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmKrLI_Brzr3PzDr12T3n8PI1a505hb6HIUF4bLcpT1VNBpg1GpNUYUro&s=10",
+      "alt": "New Arrivals 3",
+      "title": "Suede Shoulder Bag",
+      "price": "$89",
+      "category": "Bags"
+    },
+    {
+      "id": 4,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcKdfZvIA8N3676DbWotJaAB5EX44A4Jfa8fcxpb8sYsHZFeRVKveB44M&s=10",
+      "alt": "New Arrivals 4",
+      "title": "Mary Jane Shoes",
+      "price": "$74",
+      "category": "Shoes"
+    },
+    {
+      "id": 5,
+      "img": "https://static.lichishop.ru/product/49559/5f7b8485108a395700b3e6b95fb7ac8f.jpg",
+      "alt": "New Arrivals 5",
+      "title": "Ribbed Knit Top",
+      "price": "$38",
+      "category": "Tops"
+    },
+    {
+      "id": 6,
+      "img": "https://m.media-amazon.com/images/I/71ncTXQ7tgL._AC_UY1000_.jpg",
+      "alt": "New Arrivals 6",
+      "title": "Cropped Tweed Jacket",
+      "price": "$105",
+      "category": "Jackets"
+    },
+    {
+      "id": 7,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw6mzwiZpsEz3Qt5B90Kgm1Eg6wPAnLftEpcp7frZWNZ3crsjDe7YSgo4&s=10",
+      "alt": "New Arrivals 7",
+      "title": "Mini Leather Bag",
+      "price": "$79",
+      "category": "Bags"
+    },
+    {
+      "id": 8,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrg3Afh_jFBXDhwEHi0GeVUVbus3uvTFZyq4rN5barthb_TQT2CVK3a48b&s=10",
+      "alt": "New Arrivals 8",
+      "title": "Satin Midi Dress",
+      "price": "$95",
+      "category": "Dresses"
+    },
+    {
+      "id": 9,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc5SgJK0iLEl1ZHHftQ2pedCI6-glDEWUhYaOgqUetWHKiXeRspXPNu7I3&s=10",
+      "alt": "New Arrivals 9",
+      "title": "Vintage Denim Jeans",
+      "price": "$62",
+      "category": "Jeans"
+    },
+    {
+      "id": 10,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0v9y6qnLq02awK057iIkAmkthmpPy8e-3kXcQPVEq42iVtF2dWz89cP7Y&s=10",
+      "alt": "New Arrivals 10",
+      "title": "Bow Ballet Flats",
+      "price": "$59",
+      "category": "Shoes"
+    },
+    {
+      "id": 11,
+      "img": "https://cdn-sh1.vigbo.com/shops/f03fe34373e22852b38dc295f9107451/products/22487153/images/3-3625280aa9e00bbb6d82a193e935a3b8.jpg",
+      "alt": "New Arrivals 11",
+      "title": "Oversized Wool Coat",
+      "price": "$145",
+      "category": "Coats"
+    },
+    {
+      "id": 12,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6E3hVOP8dy1yg7XkMNh6qpFh3U19AY3alKZ72BbG1EKGRM6hkmgB0Hv4g&s=10",
+      "alt": "New Arrivals 12",
+      "title": "Gold Charm Bracelet",
+      "price": "$32",
+      "category": "Jewelry"
+    }
+  ],
+  "BestSellers": [
+    {
+      "id": 1,
+      "img": "./src/assets/Image/BestSellers/Coat.jpeg",
+      "alt": "Best Seller 1",
+      "title": "Classic Trench Coat",
+      "price": "$135",
+      "category": "Coats"
+    },
+    {
+      "id": 2,
+      "img": "./src/assets/Image/BestSellers/Loafers.jpeg",
+      "alt": "Best Seller 2",
+      "title": "Leather Loafers",
+      "price": "$82",
+      "category": "Shoes"
+    },
+    {
+      "id": 3,
+      "img": "./src/assets/Image/BestSellers/Bag.jpeg",
+      "alt": "Best Seller 3",
+      "title": "Structured Leather Bag",
+      "price": "$110",
+      "category": "Bags"
+    },
+    {
+      "id": 4,
+      "img": "./src/assets/Image/BestSellers/Pants.jpeg",
+      "alt": "Best Seller 4",
+      "title": "Tailored Wide-Leg Pants",
+      "price": "$65",
+      "category": "Trousers"
+    },
+    {
+      "id": 5,
+      "img": "./src/assets/Image/BestSellers/Earrings.jpeg",
+      "alt": "Best Seller 5",
+      "title": "Pearl Drop Earrings",
+      "price": "$42",
+      "category": "Jewelry"
+    },
+    {
+      "id": 6,
+      "img": "./src/assets/Image/BestSellers/belt.jpeg",
+      "alt": "Best Seller 6",
+      "title": "Classic Leather Belt",
+      "price": "$48",
+      "category": "Accessories"
+    }
+  ],
+  "CustomerReviews": [
+    {
+      "id": 1,
+      "name": "Emily R.",
+      "rating": 5,
+      "comment": "Beautiful quality and timeless style. I absolutely love it!",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "name": "Sophia M.",
+      "rating": 5,
+      "comment": "Elegant pieces and lovely details. Highly recommended!",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "name": "Olivia K.",
+      "rating": 5,
+      "comment": "My new favorite boutique. The collection is gorgeous!",
+      "verified": true
+    }
+  ],
+  "ShopProduct": [
+    {
+      "id": "1",
+      "img": "./src/assets/Image/ShopProduct/Soft Knit Sweater.png",
+      "alt": "ShopProduct1",
+      "title": "Soft Knit Sweater",
+      "price": "$68",
+      "category": "Clothing"
+    },
+    {
+      "id": "2",
+      "img": "./src/assets/Image/ShopProduct/pleated mini skirt.jpeg",
+      "alt": "ShopProduct2",
+      "title": "Pleated mini skirt",
+      "price": "$52",
+      "category": "Clothing"
+    },
+    {
+      "id": "3",
+      "img": "./src/assets/Image/ShopProduct/Leather Bag.jpeg",
+      "alt": "ShopProduct3",
+      "title": "Structured Leather Bag",
+      "price": "$110",
+      "category": "Bags"
+    },
+    {
+      "id": "4",
+      "img": "./src/assets/Image/ShopProduct/Wide Leg.jpeg",
+      "alt": "ShopProduct4",
+      "title": "Tailored Wide-Leg Pants ",
+      "price": "$74",
+      "category": "Clothing"
+    },
+    {
+      "id": "5",
+      "img": "./src/assets/Image/ShopProduct/Ribbed Knit Top.jpeg",
+      "alt": "ShopProduct5",
+      "title": "Ribbed knit top",
+      "price": "$38",
+      "category": "Clothing"
+    },
+    {
+      "id": "6",
+      "img": "./src/assets/Image/ShopProduct/Earring.jpeg",
+      "alt": "ShopProduct6",
+      "title": "Pearl drop earring",
+      "price": "$42",
+      "category": "Accessories"
+    }
+  ],
+  "FeaturedCollections": [
+    {
+      "id": 1,
+      "title": "Minimal Style",
+      "description": "Simple pieces and effortless looks for everyday elegance.",
+      "image": "./src/assets/Image/FeaturedCollections/Minimal Style.jpeg",
+      "alt": "FeaturedCollections1",
+      "link": "/shop?collection=minimal-style"
+    },
+    {
+      "id": 2,
+      "title": "Old Money",
+      "description": "Timeless outfits inspired by classic luxury.",
+      "image": "./src/assets/Image/FeaturedCollections/Old Money.jpg",
+      "alt": "FeaturedCollections2",
+      "link": "/shop?collection=old-money"
+    },
+    {
+      "id": 3,
+      "title": "Summer Edit",
+      "description": "Fresh and effortless looks for sunny days.",
+      "image": "./src/assets/Image/FeaturedCollections/Summer Edit.jpeg",
+      "alt": "FeaturedCollections3",
+      "link": "/shop?collection=summer-edit"
+    },
+    {
+      "id": 4,
+      "title": "Everyday Chic",
+      "description": "Comfortable outfits with a touch of sophistication.",
+      "image": "./src/assets/Image/FeaturedCollections/Everyday Chic.jpeg",
+      "alt": "FeaturedCollections4",
+      "link": "/shop?collection=everyday-chic"
+    },
+    {
+      "id": 5,
+      "title": "Evening Wear",
+      "description": "Elegant looks for special moments and occasions.",
+      "image": "./src/assets/Image/FeaturedCollections/Evening Wear.jpeg",
+      "alt": "FeaturedCollections5",
+      "link": "/shop?collection=evening-wear"
+    },
+    {
+      "id": 6,
+      "title": "Seasonal Picks",
+      "description": "Discover our favorite styles of the season.",
+      "image": "./src/assets/Image/FeaturedCollections/Seasonal Picks.jpeg",
+      "alt": "FeaturedCollections6",
+      "link": "/shop?collection=seasonal-picks"
+    }
+  ]
+}

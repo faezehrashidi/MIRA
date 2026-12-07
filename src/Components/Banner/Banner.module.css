@@ -1,0 +1,35 @@
+/* start banner */
+@media (max-width: 660px) {
+  .banner {
+    width: 100%;
+  }
+  .bannerSwiper img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+  }
+}
+@media (min-width: 661px) and (max-width: 1024px) {
+  .banner {
+    width: 100%;
+  }
+  .bannerSwiper img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+  }
+}
+@media (min-width: 1024px) {
+  .banner {
+    width: 100%;
+  }
+  .bannerSwiper img {
+    width: 100%;
+    height: 750px;
+    object-fit: cover;
+    display: block;
+  }
+}
+/* end banner */
