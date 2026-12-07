@@ -1,5 +1,5 @@
 import style from "./AboutStory.module.css";
-import story from "../../assets/Image/AboutStory/Story.jpeg";
+import story from "../../assets/Image/AboutStory/story.jpeg";
 
 const AboutStory = () => {
   return (

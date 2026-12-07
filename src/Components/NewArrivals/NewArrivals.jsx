@@ -2,7 +2,7 @@ import FetchAll from "../../Hooks/FetchAll";
 import { Swiper, SwiperSlide } from "swiper/react";
 import style from "./NewArrivals.module.css";
 const NewArrivals = () => {
-  const newArrivals = FetchAll("http://localhost:3000/NewArrivals");
+  const newArrivals = FetchAll("https://mira-hv3v.onrender.com");
   return (
     <>
       <section className={style.NewArrivals}>

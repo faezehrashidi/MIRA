@@ -2,7 +2,7 @@ import FetchAll from "../../Hooks/FetchAll";
 import style from "./Customer.module.css";
 
 const Customer = () => {
-  const customerReviews = FetchAll("http://localhost:3000/CustomerReviews");
+  const customerReviews = FetchAll("https://mira-hv3v.onrender.com");
   return (
     <>
       <section className={style.customer}>

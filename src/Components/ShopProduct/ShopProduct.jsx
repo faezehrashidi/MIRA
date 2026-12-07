@@ -1,7 +1,7 @@
 import FetchAll from "../../Hooks/FetchAll";
 import style from "./ShopProduct.module.css";
 const ShopProduct = ({ selectedCategories, sortBy, priceRange }) => {
-  const shopProduct = FetchAll("http://localhost:3000/ShopProduct");
+  const shopProduct = FetchAll("https://mira-hv3v.onrender.com");
 
   const filteredProducts = shopProduct?.filter((elem) => {
     const productPrice = Number(elem.price.replace("$", ""));
