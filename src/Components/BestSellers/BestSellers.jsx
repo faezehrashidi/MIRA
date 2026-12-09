@@ -13,7 +13,10 @@ const BestSellers = () => {
           {bestSellers?.map((elem) => {
             return (
               <div className={style.product} key={elem.id}>
-                <img src={elem.img} alt={elem.alt} />
+                <img
+                  src={`${import.meta.env.BASE_URL}${elem.img.replace(/^\//, "")}`}
+                  alt={elem.alt}
+                />
                 <h3>{elem.title}</h3>
                 <span>{elem.price}</span>
                 <p>{elem.category}</p>

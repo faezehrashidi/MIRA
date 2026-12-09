@@ -2,7 +2,9 @@ import style from "./FeaturedCollections.module.css";
 import FetchAll from "../../Hooks/FetchAll";
 import { Link } from "react-router-dom";
 const FeaturedCollections = () => {
-  const featuredCollections = FetchAll("https://mira-hv3v.onrender.com/FeaturedCollections");
+  const featuredCollections = FetchAll(
+    "https://mira-hv3v.onrender.com/FeaturedCollections",
+  );
   return (
     <section className={style.featuredCollections}>
       <div className={style.sectionHeader}>
@@ -20,7 +22,10 @@ const FeaturedCollections = () => {
             <div className={style.collectionCard} key={item.id}>
               <Link to={item.link} className={style.collectionLink}>
                 <div className={style.collectionImage}>
-                  <img src={item.image} alt={item.alt} />
+                  <img
+                    src={`${import.meta.env.BASE_URL}${item.image.replace(/^\//, "")}`}
+                    alt={item.alt}
+                  />
                 </div>
                 <div className={style.collectionInfo}>
                   <h3>{item.title}</h3>

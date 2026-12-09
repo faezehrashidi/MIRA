@@ -34,7 +34,10 @@ const ShopProduct = ({ selectedCategories, sortBy, priceRange }) => {
       <div className={style.cards}>
         {sortedProducts.map((elem) => (
           <div className={style.card} key={elem.id}>
-            <img src={elem.img} alt={elem.alt} />
+            <img
+              src={`${import.meta.env.BASE_URL}${elem.img.replace(/^\//, "")}`}
+              alt={elem.alt}
+            />
             <h3>{elem.title}</h3>
             <span>{elem.price}</span>
             <p>{elem.category}</p>
