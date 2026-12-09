@@ -1,16 +1,89 @@
-# React + Vite
+# MIRA | Fashion Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and elegant fashion e-commerce website built with React.js.
 
-Currently, two official plugins are available:
+MIRA is a fashion store web application designed to provide a clean, smooth, and user-friendly shopping experience. It features a minimalist design, organized product sections, and interactive shopping components.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+[View MIRA Live](https://mira-1-yp30.onrender.com/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Modern and elegant user interface
+- Responsive layout for different screen sizes
+- Product browsing and category filtering
+- Product sorting by price
+- Price range filtering
+- Featured products and collections
+- New arrivals and best sellers sections
+- Customer reviews section
+- React Router navigation
+- Dynamic product data fetched from an API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- Bootstrap
+- React Bootstrap
+- Swiper.js
+- Vite
+- Fetch API
+- REST API
+- Node.js
+- Express.js
+
+## Pages
+
+- Home
+- Shop
+- Collections
+- About
+
+## Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/faezehrashidi/MIRA.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd MIRA
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the frontend:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Start the API server in a separate terminal:
+
+   ```bash
+   node server.js
+   ```
+
+## Project Structure
+
+The project is organized into reusable React components, separate pages, styling files, and API data.
+
+## Author
+
+**Faezeh Rashidi**
+
+Junior Front-End Developer
+
+[GitHub Profile](https://github.com/faezehrashidi)
