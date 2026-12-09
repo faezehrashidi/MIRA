@@ -1,31 +1,36 @@
 /* start Categories */
 @media (max-width: 660px) {
   .categories {
-    width: 98%;
-    max-width: 90%;
+    width: 100%;
     min-height: 130px;
     background-color: #f8f1e8;
     padding: 22px 12px;
     box-sizing: border-box;
   }
+
   .icons {
-    width: 90%;
+    width: 100%;
     display: flex;
-    flex-flow: row wrap;
+    flex-flow: row nowrap;
     justify-content: space-around;
     align-items: center;
     gap: 18px 8px;
   }
+
   .icon {
+    flex: 1 1 60px;
+    min-width: 0;
     display: flex;
-    flex-flow: column;
+    flex-flow: column nowrap;
     justify-content: center;
     align-items: center;
     gap: 10px;
   }
+
   .logo {
-    width: 55px;
-    height: 55px;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
     background-color: #4a2029;
     border-radius: 50%;
     display: flex;
@@ -33,10 +38,12 @@
     align-items: center;
     transition: all 0.3s ease;
   }
+
   .logo svg {
     width: 25px;
     height: 25px;
   }
+
   .icon h3 {
     margin: 0;
     font-family: Poppins-Regular, sans-serif;
@@ -46,6 +53,7 @@
     text-align: center;
   }
 }
+
 @media (min-width: 661px) and (max-width: 1023px) {
   .categories {
     width: 100%;
