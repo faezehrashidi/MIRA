@@ -1,7 +1,7 @@
 import FetchAll from "../../Hooks/FetchAll";
 import style from "./BestSellers.module.css";
 const BestSellers = () => {
-  const bestSellers = FetchAll("https://mira-hv3v.onrender.com");
+  const bestSellers = FetchAll("https://mira-hv3v.onrender.com/BestSellers");
   return (
     <>
       <section className={style.bestSellers}>

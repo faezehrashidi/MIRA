@@ -2,7 +2,7 @@ import FetchAll from "../../Hooks/FetchAll";
 import { Swiper, SwiperSlide } from "swiper/react";
 import style from "./NewArrivals.module.css";
 const NewArrivals = () => {
-  const newArrivals = FetchAll("https://mira-hv3v.onrender.com");
+  const newArrivals = FetchAll("https://mira-hv3v.onrender.com/NewArrivals");
   return (
     <>
       <section className={style.NewArrivals}>
@@ -35,8 +35,8 @@ const NewArrivals = () => {
         >
           {newArrivals?.map((elem) => {
             return (
-              <SwiperSlide>
-                <div className={style.product} key={elem.id}>
+              <SwiperSlide key={elem.id}>
+                <div className={style.product}>
                   <img src={elem.img} alt={elem.alt} />
                   <h3>{elem.title}</h3>
                   <span>{elem.price}</span>

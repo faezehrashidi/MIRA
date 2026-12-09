@@ -2,7 +2,7 @@ import style from "./FeaturedCollections.module.css";
 import FetchAll from "../../Hooks/FetchAll";
 import { Link } from "react-router-dom";
 const FeaturedCollections = () => {
-  const featuredCollections = FetchAll("https://mira-hv3v.onrender.com");
+  const featuredCollections = FetchAll("https://mira-hv3v.onrender.com/FeaturedCollections");
   return (
     <section className={style.featuredCollections}>
       <div className={style.sectionHeader}>

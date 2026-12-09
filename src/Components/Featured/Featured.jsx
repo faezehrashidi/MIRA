@@ -2,7 +2,7 @@ import FetchAll from "../../Hooks/FetchAll";
 import style from "./Featured.module.css";
 import { Swiper, SwiperSlide } from "swiper/react";
 const Featured = () => {
-  const featured = FetchAll("https://mira-hv3v.onrender.com");
+  const featured = FetchAll("https://mira-hv3v.onrender.com/Featured");
   console.log(featured);
   return (
     <>
